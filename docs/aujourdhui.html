@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><meta name="robots" content="noindex"><title>Vidéo du jour — Ça s’est vraiment passé</title></head><body><main><header><img src="icone.png" alt=""><div><strong>Ça s’est vraiment passé</strong><br><span style="color:#aaa">@cs_vp</span></div></header><nav><a href="index.html">Accueil</a><a href="privacy.html">Confidentialité</a><a href="terms.html">Conditions d’utilisation</a></nav>
+<h1 id="t">Vidéo du jour</h1><div id="c">Chargement…</div>
+<script>
+const jour=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(new Date());
+fetch('planning.json?'+Date.now()).then(r=>r.json()).then(p=>{const c=document.getElementById('c'),v=p[jour];
+if(!v){c.textContent='Pas de vidéo prévue aujourd’hui ('+jour+').';return;}
+document.getElementById('t').textContent=v.video+' — '+v.titre;
+c.innerHTML='<p>Description TikTok :</p><div class="box" id="d"></div><button id="b">Copier la description</button><p>Dans le brouillon TikTok : colle la description, active « Contenu généré par l’IA » (Plus d’options), puis Publier.</p>';
+document.getElementById('d').textContent=v.description;
+document.getElementById('b').onclick=()=>navigator.clipboard.writeText(v.description).then(()=>document.getElementById('b').textContent='Copié ✅');});
+</script>
+<footer>© 2026 Ça s’est vraiment passé · Contact : <a href="https://github.com/cyrilplayerone/cs-vp-videos/issues">formulaire de contact</a></footer></main></body></html>

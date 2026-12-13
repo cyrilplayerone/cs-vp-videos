@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><meta name="robots" content="noindex"><title>Connexion TikTok — Ça s’est vraiment passé</title></head><body><main><header><img src="icone.png" alt=""><div><strong>Ça s’est vraiment passé</strong><br><span style="color:#aaa">@cs_vp</span></div></header><nav><a href="index.html">Accueil</a><a href="privacy.html">Confidentialité</a><a href="terms.html">Conditions d’utilisation</a></nav>
+<h1 id="t">Connexion TikTok</h1><div id="c"></div>
+<script>
+const p=new URLSearchParams(location.search),c=document.getElementById('c'),code=p.get('code');
+if(p.get('error')){c.innerHTML='<p>TikTok a refusé la connexion : '+(p.get('error_description')||p.get('error')).replace(/</g,'&lt;')+'</p>';}
+else if(code){document.getElementById('t').textContent='Connexion réussie ✅';
+c.innerHTML='<p>Copie ce code (il expire dans quelques minutes et ne sert qu’une fois) :</p><div class="box" id="k"></div><button id="b">Copier le code</button><p>Puis va sur <a href="https://github.com/cyrilplayerone/cs-vp-videos/actions/workflows/tiktok-brouillon.yml">GitHub → Actions → TikTok brouillon</a>, clique sur <b>Run workflow</b>, colle le code dans le champ « code » et lance.</p>';
+document.getElementById('k').textContent=code;
+document.getElementById('b').onclick=()=>navigator.clipboard.writeText(code).then(()=>document.getElementById('b').textContent='Copié ✅');}
+else c.innerHTML='<p>Page de retour de la connexion TikTok.</p>';
+</script>
+<footer>© 2026 Ça s’est vraiment passé · Contact : <a href="https://github.com/cyrilplayerone/cs-vp-videos/issues">formulaire de contact</a></footer></main></body></html>
