@@ -12,7 +12,10 @@ API = "https://open.tiktokapis.com"
 RAW = "https://raw.githubusercontent.com/cyrilplayerone/cs-vp-videos/refs/heads/claude/videos/{}.mp4"
 REDIRECT = "https://cyrilplayerone.github.io/cs-vp-videos/callback.html"
 STATE, SENT = "state/tiktok.enc", "state/envoyes.json"
-KEY, SECRET = os.environ["TIKTOK_CLIENT_KEY"].strip(), os.environ["TIKTOK_CLIENT_SECRET"].strip()
+KEY, SECRET = os.environ.get("TIKTOK_CLIENT_KEY", "").strip(), os.environ.get("TIKTOK_CLIENT_SECRET", "").strip()
+if not KEY or not SECRET:
+    print("::notice::Appli TikTok pas encore configurée (secrets TIKTOK_CLIENT_KEY / TIKTOK_CLIENT_SECRET absents) : rien à faire.")
+    sys.exit(0)
 
 
 def req(method, url, data=None, headers=None, form=False):
@@ -44,7 +47,8 @@ def tokens():
              "grant_type": "authorization_code", "redirect_uri": REDIRECT}
     else:
         if not os.path.exists(STATE):
-            sys.exit("Pas encore connecté : lance une première fois avec le code d'autorisation.")
+            print("::notice::Pas encore connecté à TikTok : lance une première fois avec le code d'autorisation. Rien à faire.")
+            sys.exit(0)
         refresh = crypt(["-d"], open(STATE, "rb").read()).decode()
         d = {"client_key": KEY, "client_secret": SECRET, "grant_type": "refresh_token", "refresh_token": refresh}
     t = req("POST", API + "/v2/oauth/token/", d, form=True)
