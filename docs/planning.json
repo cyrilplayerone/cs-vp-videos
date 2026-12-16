@@ -1,62 +1,77 @@
 {
- "2026-12-14": {
-  "video": "05",
-  "titre": "🪂 D.B. Cooper : l'homme qui a disparu dans le ciel",
-  "description": "1971 : un homme prend le contrôle d'un avion, obtient 200 000 dollars et saute en parachute dans la nuit. On ne l'a jamais retrouvé. L'énigme D.B. Cooper reste entière. Ta théorie ?\n\n#histoirevraie #dbcooper #mystere #enigme #fbi"
- },
- "2026-12-15": {
-  "video": "06",
-  "titre": "🌴 Il a continué la guerre 29 ans de trop : Hiroo Onoda",
-  "description": "Hiroo Onoda a continué la guerre dans la jungle des Philippines… 29 ans après la fin de la Seconde Guerre mondiale. Tu devines ce qui l'a fait sortir ?\n\n#histoirevraie #hiroonoda #japon #secondeguerremondiale #histoire"
- },
- "2026-12-16": {
-  "video": "07",
-  "titre": "🐕 Hachikō : le chien qui a attendu son maître presque 10 ans",
-  "description": "Chaque soir, Hachikō attendait son maître à la gare de Shibuya. Son maître n'est jamais revenu… et il l'a attendu presque 10 ans 🐕 L'histoire vraie du chien le plus fidèle du monde.\n\n#histoirevraie #hachiko #chien #fidelite #japon"
- },
- "2026-12-17": {
-  "video": "08",
-  "titre": "🚢 Violet Jessop : elle a survécu au Titanic… et pas seulement",
-  "description": "Violet Jessop était à bord de l'Olympic, du Titanic et du Britannic lors de leurs trois catastrophes… et elle s'en est sortie à chaque fois. On l'appelle Miss Insubmersible. Tu serais remonté à bord ?\n\n#histoirevraie #titanic #violetjessop #naufrage #histoire"
- },
- "2026-12-18": {
-  "video": "09",
-  "titre": "🌍 Stanislav Petrov, l'homme qui a peut-être sauvé le monde",
-  "description": "26 septembre 1983 : l'alarme annonce des missiles américains. Stanislav Petrov a quelques minutes pour décider… et il choisit de ne pas y croire. Tu aurais fait quoi à sa place ?\n\n#histoirevraie #stanislavpetrov #guerrefroide #urss #histoire"
- },
- "2026-12-19": {
-  "video": "10",
-  "titre": "🏰 Le facteur Cheval : 33 ans de cailloux pour construire un palais",
-  "description": "Pendant 33 ans, le facteur Ferdinand Cheval a ramassé des cailloux pendant sa tournée pour bâtir seul son Palais idéal, à Hauterives. Aujourd'hui, c'est un monument historique. Tu le connaissais ?\n\n#histoirevraie #facteurcheval #palaisideal #drome #patrimoine"
- },
- "2026-12-20": {
-  "video": "11",
-  "titre": "🚀 Apollo 13 : sauvés par du scotch à 300 000 km de la Terre",
-  "description": "Apollo 13, avril 1970 : un réservoir explose en route vers la Lune. Pour rentrer, les trois astronautes bricolent un filtre avec des sacs, du carton… et du scotch. Tu aurais gardé ton calme ?\n\n#histoirevraie #apollo13 #nasa #espace #histoire"
- },
- "2026-12-21": {
-  "video": "12",
-  "titre": "🧊 Shackleton : leur bateau broyé par la glace, les 28 hommes reviennent",
-  "description": "Ernest Shackleton et ses 28 hommes ont perdu leur bateau, l'Endurance, broyé par la glace de l'Antarctique. Deux ans plus tard, ils étaient tous vivants. Tu serais reparti chercher les autres ?\n\n#histoirevraie #shackleton #endurance #antarctique #exploration"
- },
- "2026-12-22": {
-  "video": "13",
-  "titre": "🐺 Balto et Togo : les chiens qui ont sauvé une ville en Alaska",
-  "description": "Alaska, 1925 : pour apporter un remède à la ville de Nome, 20 équipes de chiens de traîneau se relaient sur 1 085 km dans le blizzard. Pour toi, le vrai héros : Balto ou Togo ?\n\n#histoirevraie #balto #togo #chiendetraineau #alaska"
- },
- "2026-12-23": {
-  "video": "14",
-  "titre": "🪂 Joseph Kittinger : il saute de 31 km, depuis le bord de l'espace",
-  "description": "Joseph Kittinger a sauté d'une nacelle à 31 km d'altitude en 1960, avec un gant qui ne fonctionnait plus. Plus de 4 minutes de chute libre à près de 1 000 km/h. Tu aurais sauté ?\n\n#histoirevraie #kittinger #record #espace #histoire"
- },
- "2026-12-24": {
-  "video": "15",
-  "titre": "📮 May Pierstorff : la petite fille envoyée par la poste en 1914",
-  "description": "En 1914, dans l'Idaho, les parents de May Pierstorff l'ont envoyée chez sa grand-mère… comme un colis postal, avec des timbres collés sur son manteau. Tu aurais aimé voyager comme ça ?\n\n#histoirevraie #insolite #poste #anecdote #histoire"
- },
- "2026-12-25": {
-  "video": "16",
-  "titre": "🏺 Ils creusent un puits et trouvent 8 000 soldats : l'armée de terre cuite",
-  "description": "En 1974, en Chine, des paysans creusent un puits… et tombent sur l'armée de terre cuite : 8 000 soldats d'argile vieux de plus de 2 200 ans, tous différents. Tu aurais continué à creuser ?\n\n#histoirevraie #armeedeterrecuite #chine #archeologie #histoire"
- }
+  "2026-12-14": {
+    "video": "05",
+    "titre": "🪂 D.B. Cooper : l'homme qui a disparu dans le ciel",
+    "description": "1971 : un homme prend le contrôle d'un avion, obtient 200 000 dollars et saute en parachute dans la nuit. On ne l'a jamais retrouvé. L'énigme D.B. Cooper reste entière. Ta théorie ?\n\n#histoirevraie #dbcooper #mystere #enigme #fbi"
+  },
+  "2026-12-15": {
+    "video": "06",
+    "titre": "🌴 Il a continué la guerre 29 ans de trop : Hiroo Onoda",
+    "description": "Hiroo Onoda a continué la guerre dans la jungle des Philippines… 29 ans après la fin de la Seconde Guerre mondiale. Tu devines ce qui l'a fait sortir ?\n\n#histoirevraie #hiroonoda #japon #secondeguerremondiale #histoire"
+  },
+  "2026-12-16": {
+    "video": "07",
+    "titre": "🐕 Hachikō : le chien qui a attendu son maître presque 10 ans",
+    "description": "Chaque soir, Hachikō attendait son maître à la gare de Shibuya. Son maître n'est jamais revenu… et il l'a attendu presque 10 ans 🐕 L'histoire vraie du chien le plus fidèle du monde.\n\n#histoirevraie #hachiko #chien #fidelite #japon"
+  },
+  "2026-12-17": {
+    "video": "08",
+    "titre": "🚢 Violet Jessop : elle a survécu au Titanic… et pas seulement",
+    "description": "Violet Jessop était à bord de l'Olympic, du Titanic et du Britannic lors de leurs trois catastrophes… et elle s'en est sortie à chaque fois. On l'appelle Miss Insubmersible. Tu serais remonté à bord ?\n\n#histoirevraie #titanic #violetjessop #naufrage #histoire"
+  },
+  "2026-12-18": {
+    "video": "09",
+    "titre": "🌍 Stanislav Petrov, l'homme qui a peut-être sauvé le monde",
+    "description": "26 septembre 1983 : l'alarme annonce des missiles américains. Stanislav Petrov a quelques minutes pour décider… et il choisit de ne pas y croire. Tu aurais fait quoi à sa place ?\n\n#histoirevraie #stanislavpetrov #guerrefroide #urss #histoire"
+  },
+  "2026-12-19": {
+    "video": "10",
+    "titre": "🏰 Le facteur Cheval : 33 ans de cailloux pour construire un palais",
+    "description": "Pendant 33 ans, le facteur Ferdinand Cheval a ramassé des cailloux pendant sa tournée pour bâtir seul son Palais idéal, à Hauterives. Aujourd'hui, c'est un monument historique. Tu le connaissais ?\n\n#histoirevraie #facteurcheval #palaisideal #drome #patrimoine"
+  },
+  "2026-12-20": {
+    "video": "11",
+    "titre": "🚀 Apollo 13 : sauvés par du scotch à 300 000 km de la Terre",
+    "description": "Apollo 13, avril 1970 : un réservoir explose en route vers la Lune. Pour rentrer, les trois astronautes bricolent un filtre avec des sacs, du carton… et du scotch. Tu aurais gardé ton calme ?\n\n#histoirevraie #apollo13 #nasa #espace #histoire"
+  },
+  "2026-12-21": {
+    "video": "12",
+    "titre": "🧊 Shackleton : leur bateau broyé par la glace, les 28 hommes reviennent",
+    "description": "Ernest Shackleton et ses 28 hommes ont perdu leur bateau, l'Endurance, broyé par la glace de l'Antarctique. Deux ans plus tard, ils étaient tous vivants. Tu serais reparti chercher les autres ?\n\n#histoirevraie #shackleton #endurance #antarctique #exploration"
+  },
+  "2026-12-22": {
+    "video": "13",
+    "titre": "🐺 Balto et Togo : les chiens qui ont sauvé une ville en Alaska",
+    "description": "Alaska, 1925 : pour apporter un remède à la ville de Nome, 20 équipes de chiens de traîneau se relaient sur 1 085 km dans le blizzard. Pour toi, le vrai héros : Balto ou Togo ?\n\n#histoirevraie #balto #togo #chiendetraineau #alaska"
+  },
+  "2026-12-23": {
+    "video": "14",
+    "titre": "🪂 Joseph Kittinger : il saute de 31 km, depuis le bord de l'espace",
+    "description": "Joseph Kittinger a sauté d'une nacelle à 31 km d'altitude en 1960, avec un gant qui ne fonctionnait plus. Plus de 4 minutes de chute libre à près de 1 000 km/h. Tu aurais sauté ?\n\n#histoirevraie #kittinger #record #espace #histoire"
+  },
+  "2026-12-24": {
+    "video": "15",
+    "titre": "📮 May Pierstorff : la petite fille envoyée par la poste en 1914",
+    "description": "En 1914, dans l'Idaho, les parents de May Pierstorff l'ont envoyée chez sa grand-mère… comme un colis postal, avec des timbres collés sur son manteau. Tu aurais aimé voyager comme ça ?\n\n#histoirevraie #insolite #poste #anecdote #histoire"
+  },
+  "2026-12-25": {
+    "video": "16",
+    "titre": "🏺 Ils creusent un puits et trouvent 8 000 soldats : l'armée de terre cuite",
+    "description": "En 1974, en Chine, des paysans creusent un puits… et tombent sur l'armée de terre cuite : 8 000 soldats d'argile vieux de plus de 2 200 ans, tous différents. Tu aurais continué à creuser ?\n\n#histoirevraie #armeedeterrecuite #chine #archeologie #histoire"
+  },
+  "2026-12-26": {
+    "video": "17",
+    "titre": "☄️ Toungouska 1908 : 80 millions d'arbres couchés, et aucun cratère",
+    "description": "Le 30 juin 1908, en Sibérie, une explosion dans le ciel couche 80 millions d'arbres sur 2 000 km². Plus de cent ans après, aucun cratère n'a été trouvé. Ta théorie ?\n\n#histoirevraie #toungouska #mystere #siberie #histoire"
+  },
+  "2026-12-27": {
+    "video": "18",
+    "titre": "🌠 Ann Hodges : frappée par une météorite pendant sa sieste",
+    "description": "En 1954, en Alabama, Ann Hodges fait la sieste quand une météorite de 4 kg traverse son toit et la touche. La suite est encore plus folle. Tu l'aurais gardée ou vendue ?\n\n#histoirevraie #annhodges #meteorite #insolite #histoire"
+  },
+  "2026-12-28": {
+    "video": "19",
+    "titre": "⚡ Roy Sullivan : frappé 7 fois par la foudre… et toujours debout",
+    "description": "Roy Sullivan, garde forestier en Virginie, a été frappé par la foudre 7 fois entre 1942 et 1977. Un record du monde. Tu crois à la malchance ?\n\n#histoirevraie #roysullivan #foudre #record #insolite"
+  }
 }
